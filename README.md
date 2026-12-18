@@ -153,7 +153,6 @@ See [Security](SECURITY.md) before running or sharing generated setup scripts.
 | [MASTER_PROMPT.md](MASTER_PROMPT.md) | Complete setup prompt for fresh or existing Codex installations |
 | [DESCRIPTION.md](DESCRIPTION.md) | Suggested GitHub name, description and topics |
 | [DISCLAIMER.md](DISCLAIMER.md) | Educational-use notice, assumptions of risk and limitations |
-| [THIRD_PARTY.md](THIRD_PARTY.md) | Credits, source verification and license boundaries |
 | [LICENSE.md](LICENSE.md) | MIT license for original repository material |
 | [SECURITY.md](SECURITY.md) | Safe usage and vulnerability reporting |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution guidelines |
